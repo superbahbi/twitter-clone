@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "b=\"${VERCEL_GIT_PREVIOUS_SHA:-}\"; [ -n \"$b\" ] || exit 1; { git cat-file -e \"$b^{commit}\" 2>/dev/null || git fetch --quiet --depth=1 origin \"$b\" 2>/dev/null; } || exit 1; git diff --quiet \"$b\" HEAD -- :/web/src :/web/public :/web/package.json :/web/tsconfig.json :/web/vercel.json || exit 1"
+}
